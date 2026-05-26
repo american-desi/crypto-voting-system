@@ -1,0 +1,2 @@
+# Cryptographic Voting System
+# No external dependencies - pure Python with stdlib only
